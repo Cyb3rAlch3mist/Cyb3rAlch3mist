@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Cyb3rAlch3mist
 - 👀 I’m interested in AI, blockchain, entertainment - games, film, music and animation
-- 🌱 I’m currently learning AI tools that help with workflow and production effeciciencies 
+- 🌱 I’m currently learning AI tools that help with workflow and production efficiencies
 - 💞️ I’m looking to collaborate on games, film, music and animation
 - 📫 How to reach me jp@alchemist.fund
 - 😄 Pronouns: He/Him
